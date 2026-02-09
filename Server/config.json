@@ -1,0 +1,9 @@
+﻿{
+    "port": 7799,
+    "dll_path": "../ACE-Bypass/x64/Debug/ACE-Bypass.dll",
+    "paks_directory": "./Paks",
+    "pak_base_url": "https://cdn.example.com/paks",
+    "pak_manifest": [],
+    "log_file": "./logs/server.log",
+    "log_level": "Info"
+}

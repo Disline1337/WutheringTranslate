@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ACE-Bypass", "Module\ACE-Bypass.vcxproj", "{9BEAC963-D7C1-4D5F-B790-7C90C900F8BE}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Launcher", "Launcher\Launcher.vcxproj", "{B60241CF-95A7-422A-B785-1E5AC7191A83}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "Server\Server.csproj", "{C532D08A-2438-4DDF-B150-C047D6F79FF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+		Production|x64 = Production|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9BEAC963-D7C1-4D5F-B790-7C90C900F8BE}.Debug|x64.ActiveCfg = Debug|x64
+		{9BEAC963-D7C1-4D5F-B790-7C90C900F8BE}.Debug|x64.Build.0 = Debug|x64
+		{9BEAC963-D7C1-4D5F-B790-7C90C900F8BE}.Release|x64.ActiveCfg = Release|x64
+		{9BEAC963-D7C1-4D5F-B790-7C90C900F8BE}.Release|x64.Build.0 = Release|x64
+		{9BEAC963-D7C1-4D5F-B790-7C90C900F8BE}.Production|x64.ActiveCfg = Production|x64
+		{9BEAC963-D7C1-4D5F-B790-7C90C900F8BE}.Production|x64.Build.0 = Production|x64
+		{B60241CF-95A7-422A-B785-1E5AC7191A83}.Debug|x64.ActiveCfg = Debug|x64
+		{B60241CF-95A7-422A-B785-1E5AC7191A83}.Debug|x64.Build.0 = Debug|x64
+		{B60241CF-95A7-422A-B785-1E5AC7191A83}.Release|x64.ActiveCfg = Release|x64
+		{B60241CF-95A7-422A-B785-1E5AC7191A83}.Release|x64.Build.0 = Release|x64
+		{B60241CF-95A7-422A-B785-1E5AC7191A83}.Production|x64.ActiveCfg = Production|x64
+		{B60241CF-95A7-422A-B785-1E5AC7191A83}.Production|x64.Build.0 = Production|x64
+		{C532D08A-2438-4DDF-B150-C047D6F79FF0}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{C532D08A-2438-4DDF-B150-C047D6F79FF0}.Debug|x64.Build.0 = Debug|Any CPU
+		{C532D08A-2438-4DDF-B150-C047D6F79FF0}.Release|x64.ActiveCfg = Release|Any CPU
+		{C532D08A-2438-4DDF-B150-C047D6F79FF0}.Release|x64.Build.0 = Release|Any CPU
+		{C532D08A-2438-4DDF-B150-C047D6F79FF0}.Production|x64.ActiveCfg = Debug|Any CPU
+		{C532D08A-2438-4DDF-B150-C047D6F79FF0}.Production|x64.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {302D682B-29E5-4BB6-AB2F-2A7D2BC091C9}
+	EndGlobalSection
+EndGlobal
